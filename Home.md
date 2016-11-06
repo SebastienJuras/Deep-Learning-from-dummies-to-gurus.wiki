@@ -3,7 +3,7 @@ We generate several arrays of n random elements ( X ) and we compute them with a
 The computed elements ( or labels) is Y = X*W + b, Y is a scalar.
 We run the different algorythms by focusing on the cost, the mean and stand deviation of the weight array and the value of b.
 
-# The questions
+# The questions or issues
 ## Linear regression
 1. what is the influence of the number of inputs
 2. what is the influence of the cost functions
