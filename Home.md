@@ -13,10 +13,7 @@ We run the different algorythms by focusing on the cost, the mean and stand devi
 
 ## convolution neural network
 ### One layer
-1. what is the influence of the number of inputs
-2. what is the influence of the cost functions
-3. what is the influence of the parameters on the cost functions
-4. what is the influence of the number of batch
-5. what is the influence of the numner of epoch
+1. Not converging, meaning I don't succeed to find the good parameters to have W= [0.5] and b =[1]
+2. After some time the cost function got a NaN 
 
 
