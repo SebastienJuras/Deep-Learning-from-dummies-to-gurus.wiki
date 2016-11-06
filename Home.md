@@ -10,6 +10,7 @@ We run the different algorythms by focusing on the cost, the mean and stand devi
 3. what is the influence of the parameters on the cost functions
 4. what is the influence of the number of batch
 5. what is the influence of the numner of epoch
+
 ## convolution neural network
 ### One layer
 1. what is the influence of the number of inputs
