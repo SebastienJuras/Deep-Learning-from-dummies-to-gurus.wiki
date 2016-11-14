@@ -29,6 +29,9 @@ and we launch several time the program to monitor how many epoch it required to 
 - cnn1dg.png : traing and test costs variation and some Weight variation picture
 
 ## notes
+all the code of this experiments are : https://github.com/SebastienJuras/Deep-Learning-from-dummies-to-gurus/tree/experiment1/Experiment1-Integer-and-noise
+
+
 initial parameters of tensorflow comes from tensorflow tutorials : https://www.tensorflow.org/versions/r0.11/tutorials/mnist/pros/index.html
 
 ## conclusion
